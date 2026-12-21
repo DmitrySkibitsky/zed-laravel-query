@@ -24,9 +24,6 @@
 
 ## AI assistance
 
-<!-- Required. Tick one. If AI was used, name the tool and the exact model, and say what it did. -->
-
-- [ ] No AI tool was used.
-- [ ] An AI tool was used.
-  - Tool and model: <!-- e.g. Claude Code, claude-opus-5-5 -->
-  - What it did: <!-- e.g. wrote the fix and the tests; the author reviewed every change -->
+<!-- Required, one line: the tool and the exact model, which parts it wrote, and what a person checked
+     (only what was really checked). Write "None" if no AI tool was used.
+     E.g. Claude Code (`claude-opus-5-5`): code, tests and description. Reviewed by the author. -->

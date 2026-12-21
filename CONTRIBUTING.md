@@ -131,11 +131,14 @@ explained.
 ## Pull requests
 
 Opening a pull request fills in [the template](.github/pull_request_template.md). Keep its
-sections, and fill in **AI assistance** every time:
+sections, and fill in **AI assistance** every time, in one line:
 
-- whether an AI tool wrote or changed any part of the pull request (code, tests, docs, the
-  description itself);
-- if so, the tool and the exact model (e.g. Claude Code, `claude-opus-5-5`), and what it did.
+- the tool and the exact model, and which parts it wrote (code, tests, docs, the description
+  itself), or "None" if no AI tool was used;
+- what a person checked, and only what was really checked.
+
+For example: "Claude Code (`claude-opus-5-5`): code, tests and description. Reviewed by the
+author." Add more only when a reviewer needs it, such as a part nobody has tried on real data.
 
 No "Generated with …" lines or AI co-author trailers in commits or descriptions: the AI section
 says it once, in a form every pull request shares.
